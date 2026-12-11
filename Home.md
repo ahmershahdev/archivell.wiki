@@ -8,4 +8,11 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/ahmershahdev/archivell/main/docs/screenshots/home.png" alt="Archivell home page" width="880"></p>
 
+## Walkthrough and write-ups
+
+- [Project page](https://ahmershah.dev/projects/archivell) with screenshots and engineering notes
+- [Video walkthrough](https://ahmershah.dev/projects/archivell/walkthrough.mp4) (1:38)
+- [Case study](https://ahmershah.dev/blogs/archivell-case-study-document-management-with-approvals)
+- [Article: A draft isn't hidden if search can find it](https://ahmershah.dev/blogs/a-draft-is-not-hidden-if-search-can-find-it)
+
 [Source repository](https://github.com/ahmershahdev/archivell) · [Releases](https://github.com/ahmershahdev/archivell/releases) · [Maintainer](https://ahmershah.dev/) · [Support](mailto:support@ahmershah.dev)
